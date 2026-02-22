@@ -36,7 +36,7 @@ Welcome to my GitHub profile! I love coding 💻, building projects, and learnin
 ---
 
 ## Fun Animated Section
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="200" />  
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="200"/>  
 _Coding is fun, but coding with style is art! 🎨_
 
 ---
